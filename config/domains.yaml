@@ -43,3 +43,32 @@ domains:
     - cardiac imaging AI
     - cardiac digital twin
     - computational cardiology
+  cardiac_delivery:
+    - cardiac biotherapeutic delivery
+    - transendocardial myocardial delivery
+    - intramyocardial injection
+    - intracoronary delivery
+    - myocardial catheter delivery
+    - catheter-based gene delivery
+    - cardiac gene therapy delivery
+    - cardiac cell therapy delivery
+    - myocardial biodistribution
+    - myocardial tissue coverage
+    - myocardial retention
+    - fusion imaging guidance
+  cardiac_gene_therapy:
+    - cardiac gene therapy
+    - myocardial AAV delivery
+    - cardiac siRNA
+    - cardiac antisense oligonucleotide
+    - cardiac modified mRNA
+    - cardiomyocyte gene editing
+    - cardiac RNA therapeutics
+    - extrahepatic RNA delivery
+  cardiac_market_access:
+    - cardiac regenerative medicine regulatory submission
+    - PMDA regenerative medicine submission
+    - cardiac cell therapy reimbursement
+    - cardiac gene therapy marketing authorization
+    - cardiac regenerative therapy commercial launch
+    - post-marketing cardiac cell therapy evidence
