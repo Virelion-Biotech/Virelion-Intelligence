@@ -15,7 +15,8 @@ Mappings are configuration-backed. A finding may map to one or more modules. Map
 | CardiTrace | longitudinal cardiac phenotyping |
 | CardiBridge | multimodal data integration |
 | CardiTherapy | intervention contracts, payload and delivery-procedure metadata |
-| CardiEP | electrophysiological outcomes and EP model inputs |\n| CardiMech | structural/mechanical response and tissue remodelling |
+| CardiEP | electrophysiological outcomes and EP model inputs |
+| CardiMech | structural/mechanical response and tissue remodelling |
 | HeartTwin | multimodal cardiac modeling, heterogeneous myocardial exposure fields, and patient-specific digital-twin concepts |
 
 Every mapping should include the matched domains and a rationale. The underlying paper/dataset evidence remains authoritative; the mapping is Virelion analysis.
