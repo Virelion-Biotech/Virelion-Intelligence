@@ -1,12 +1,12 @@
 modules:
   CardiAtlas:
-    domains: [cardiac_omics, ischemic_heart, cardiac_regeneration]
+    domains: [cardiac_omics, ischemic_heart, cardiac_regeneration, cardiac_delivery, cardiac_gene_therapy, cardiac_market_access]
   CardiBench:
     domains: [computational_cardiology, cardiac_omics, cardiomyocyte_maturation]
   CardiEval:
-    domains: [computational_cardiology, cardiac_omics]
+    domains: [computational_cardiology, cardiac_omics, cardiac_market_access]
   ElectroTrace:
-    domains: [computational_cardiology]
+    domains: [computational_cardiology, cardiac_delivery]
   MyoTrace:
     domains: [cardiomyocyte_maturation, cardiac_regeneration]
   OptiCell:
@@ -14,10 +14,16 @@ modules:
   CardiLearn:
     domains: [computational_cardiology, cardiac_omics]
   CardiSim:
-    domains: [computational_cardiology, cardiac_engineering, ischemic_heart]
+    domains: [computational_cardiology, cardiac_engineering, ischemic_heart, cardiac_delivery]
   CardiTrace:
     domains: [ischemic_heart, cardiac_regeneration]
   CardiBridge:
     domains: [cardiac_omics, computational_cardiology, cardiac_engineering]
+  CardiTherapy:
+    domains: [cardiac_delivery, cardiac_gene_therapy, cardiac_regeneration]
+  CardiEP:
+    domains: [computational_cardiology, cardiac_delivery]
+  CardiMech:
+    domains: [cardiac_engineering, ischemic_heart, cardiac_delivery]
   HeartTwin:
-    domains: [computational_cardiology, cardiac_omics, ischemic_heart, cardiac_regeneration]
+    domains: [computational_cardiology, cardiac_omics, ischemic_heart, cardiac_regeneration, cardiac_delivery]
