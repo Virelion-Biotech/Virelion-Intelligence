@@ -137,3 +137,19 @@ python scripts/check_integrity.py
 ## License
 
 Copyright (c) 2026 Virelion Biotech. GPL-3.0-or-later. See `LICENSE` and `NOTICE`.
+
+
+## Cardiac delivery and commercialization intelligence
+
+The query/domain map covers cardiac biotherapeutic delivery, cardiac gene
+therapy and market access. Findings are routed to CardiAtlas for source-linked
+platform/product records, CardiTherapy for procedure metadata, CardiEval for
+independent endpoint and market-access evidence, and HeartTwin plus EP/mechanics
+stacks for downstream response modelling. A module mapping is an analytical
+routing suggestion, not proof that the target capability is implemented or
+validated.
+
+The pipeline must preserve company-reported vs independently verified source
+status. Regulatory consultation, submission preparation, application submission,
+authorization, reimbursement, launch and post-market evidence are separate
+states. Trial enrolment and preclinical collaborations are not efficacy evidence.
