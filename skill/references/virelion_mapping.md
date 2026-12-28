@@ -13,7 +13,9 @@ Mappings are configuration-backed. A finding may map to one or more modules. Map
 | CardiLearn | cardiac ML and representation learning |
 | CardiSim | simulation, mechanistic or engineering models, delivery-exposure scenario inputs (not measured tissue exposure) |
 | CardiTrace | longitudinal cardiac phenotyping |
-| CardiBridge | multimodal data integration |\n| CardiTherapy | intervention contracts, payload and delivery-procedure metadata |\n| CardiEP | electrophysiological outcomes and EP model inputs |\n| CardiMech | structural/mechanical response and tissue remodelling |
+| CardiBridge | multimodal data integration |
+| CardiTherapy | intervention contracts, payload and delivery-procedure metadata |
+| CardiEP | electrophysiological outcomes and EP model inputs |\n| CardiMech | structural/mechanical response and tissue remodelling |
 | HeartTwin | multimodal cardiac modeling, heterogeneous myocardial exposure fields, and patient-specific digital-twin concepts |
 
 Every mapping should include the matched domains and a rationale. The underlying paper/dataset evidence remains authoritative; the mapping is Virelion analysis.
